@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FACT.Application/FACT.Application.csproj" />
+  <Project Path="FACT.Domain/FACT.Domain.csproj" />
+  <Project Path="FACT.Infraestructure/FACT.Infraestructure.csproj" />
+  <Project Path="FACT/FACT.Api.csproj" />
+</Solution>

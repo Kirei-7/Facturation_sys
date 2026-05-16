@@ -1,0 +1,44 @@
+# Build
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+packages/
+
+# Entity Framework/local DB
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# Environment files
+.env
+appsettings*.json
+
+# Publish output
+publish/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other
+*.pfx
+*.key
+wwwroot/lib/

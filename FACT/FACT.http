@@ -1,0 +1,6 @@
+@FACT_HostAddress = http://localhost:5210
+
+GET {{FACT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
